@@ -1,0 +1,23 @@
+[tool.briefcase]
+project_name = "Kut Milz AI"
+bundle = "com.kutmilz.ai"
+version = "1.0.0"
+
+[tool.briefcase.app.kut_milz_ai]
+formal_name = "Kut Milz AI"
+entry_point = "app.py"
+bundle = "com.kutmilz.ai"
+version = "1.0.0"
+icon = "resources/icon"
+homepage = "https://kutmilz.ai"
+description = "Kut Milz AI FastAPI backend for iOS packaging via Briefcase."
+
+[tool.briefcase.app.kut_milz_ai.iOS]
+requires = ["fastapi", "uvicorn", "psutil", "requests"]
+support_version = "16.0"
+
+[build-system]
+requires = [
+  "briefcase>=0.3.15"
+]
+build-backend = "briefcase.build"
